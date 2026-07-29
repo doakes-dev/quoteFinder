@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<%- include("partials/header.ejs") %>
+<body>
+
+ <h1> Quote Finder </h1>
+   <form method="GET" action="/searchByKeyword">
+     Keyword: 
+     <input type="text" name="keyword">
+     <button>Search by Keyword</button>
+   </form>
+   <br>
+     <form action="/searchByAuthor">
+     <select name="authorId">
+       <% for (author of authors) { %>
+        <option value="<%=author.authorId%>">
+            <%=author.firstName%> <%=author.lastName%>
+        </option>
+        <% } %>
+     </select>
+     <button>Search by Author</button>
+   </form>
+   <br>
+    <form action="/searchByCategory">
+     <select name="category">
+    <% for (const item of categories) { %>
+        <option value="<%= item.category %>">
+            <%= item.category %>
+        </option>
+    <% } %>
+</select>
+     <button>Search by Category</button>
+   </form>
+   <br>
+    <form action="/searchByLikes">
+     <input type="text" name="userLikesMin"><input type="text" name="userLikesMax">
+</select>
+     <button>Search by Likes</button>
+   </form>
+
+</body>
+<%- include("partials/footer.ejs") %>
+</html>

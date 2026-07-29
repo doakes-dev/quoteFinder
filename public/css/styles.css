@@ -1,0 +1,59 @@
+body {
+    background-color: #f5f1e8;
+    color: #3b2f2f;
+}
+
+form {
+    margin: 0 auto;
+}
+
+button {
+    border: 3px solid  goldenrod;
+    color: #f5f1e8;
+    border-radius: 3px;
+    background-color: #6b4423;
+}
+
+button:hover {
+    background-color: #7a5130;
+}
+
+.modal-content {
+    background-color: #f5f1e8;
+    color: #3b2f2f;
+    border: 3px solid goldenrod;
+    border-radius: 12px;
+}
+
+.modal-header {
+    background-color: #4b2e19;
+    color: #f5f1e8;
+    border-bottom: 2px solid goldenrod;
+}
+
+.modal-body {
+    background-color: #f5f1e8;
+}
+
+.modal-body img {
+    max-width: 180px;
+    border: 3px solid goldenrod;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.modal-footer {
+    background-color: #e8dcc5;
+    border-top: 2px solid goldenrod;
+}
+
+.author-link {
+    color: #7a3e16;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.author-link:hover {
+    color: goldenrod;
+    text-decoration: underline;
+}
